@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda de Conteúdo</title>
+<meta name="description" content="Agenda de Conteúdo: ferramenta interna para agendar e publicar vídeos nas próprias contas do TikTok, usando o Login Kit e a Content Posting API oficiais.">
+<link rel="icon" href="icone.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--muted:light-dark(#555b62,#9aa7ab);--rule:light-dark(#d9dde0,#263236);--accent:light-dark(#0b5d63,#5cc3c9);--band:light-dark(#0b5d63,#0f3a3e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:40px;align-items:center;padding:64px 0}
+.hero img{width:100%;border-radius:40px;box-shadow:0 20px 50px rgb(0 0 0/.3)}
+h1{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:clamp(36px,6vw,54px);line-height:1.05;margin:0 0 16px}
+.hero p{font-size:19px;margin:0;opacity:.92}
+h2{font-size:22px;margin:0 0 16px}
+section{padding:48px 0;border-bottom:1px solid var(--rule)}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;padding:0;margin:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s}
+ol li::before{content:counter(s);display:block;font:600 34px/1 Inter,sans-serif;color:var(--accent);margin-bottom:8px}
+.en{color:var(--muted);font-size:15px;margin-top:6px}
+footer{padding:32px 0 56px;font-size:15px;color:var(--muted)}
+footer a,section a{color:var(--accent)}
+footer nav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:10px}
+@media(max-width:640px){.hero{grid-template-columns:1fr;padding:40px 0}.hero img{width:120px;border-radius:24px;order:-1}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap">
+</head>
+<body>
+<header>
+<div class="wrap hero">
+<div>
+<h1>Agenda de Conteúdo</h1>
+<p>Ferramenta interna para agendar e publicar vídeos nas nossas próprias contas do TikTok, pelas APIs oficiais.</p>
+<p class="en" style="color:#d6eef0">An internal tool to schedule and publish videos to our own TikTok accounts through TikTok's official APIs.</p>
+</div>
+<img src="icone.png" alt="Ícone do Agenda de Conteúdo: um calendário com um botão de play">
+</div>
+</header>
+<main class="wrap">
+<section>
+<h2>Como funciona · How it works</h2>
+<ol>
+<li><strong>Autorização oficial.</strong> O titular conecta a conta pela tela de autorização do TikTok (Login Kit). Nunca pedimos senha.<div class="en">The account owner connects through TikTok's authorization screen. We never ask for passwords.</div></li>
+<li><strong>Calendário.</strong> O titular escolhe os vídeos, as legendas e os horários de cada publicação.<div class="en">The owner picks the videos, captions and posting times.</div></li>
+<li><strong>Publicação.</strong> No horário marcado, o vídeo é enviado e publicado pela Content Posting API, respeitando as configurações da conta.<div class="en">At the scheduled time, the video is uploaded and published through the Content Posting API, respecting the account's settings.</div></li>
+<li><strong>Acompanhamento.</strong> O titular vê se cada post foi publicado ou falhou e pode revogar o acesso quando quiser.<div class="en">The owner sees whether each post was published or failed, and can revoke access at any time.</div></li>
+</ol>
+</section>
+<section>
+<h2>Privacidade · Privacy</h2>
+<p>Os dados de autorização ficam no computador de quem opera a ferramenta e são usados só para publicar o que o titular agendou. Não vendemos nem compartilhamos dados. Detalhes na <a href="privacidade.html">Política de Privacidade</a>.</p>
+<p class="en">Authorization data stays on the operator's computer and is used only to publish what the owner scheduled. We do not sell or share data. See the <a href="privacidade.html#en">Privacy Policy</a>.</p>
+</section>
+</main>
+<footer class="wrap">
+<nav><a href="termos.html">Termos de Uso · Terms of Service</a><a href="privacidade.html">Política de Privacidade · Privacy Policy</a></nav>
+Contato · Contact: adrianoq068@gmail.com
+</footer>
+</body>
+</html>
